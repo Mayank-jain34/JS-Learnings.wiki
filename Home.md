@@ -1,4 +1,4 @@
-Welcome to the JS-Learnings wiki!
+Welcome to the My JS Learnings wiki!
 
 ### Quick Trick Questions:
 1. How to check if a function is invoked with `new` Keyword? 
